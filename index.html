@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>prince Training Institute | Student Registration</title>
+
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+
+                <i class="fa-solid fa-graduation-cap"></i>
+
+                <h2>prince Training Institute</h2>
+
+            </div>
+
+            <ul>
+
+                <li><a href="#home">Home</a></li>
+
+                <li><a href="#register">Register</a></li>
+
+                <li><a href="#students">Students</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>Student Course Registration Portal</h1>
+
+            <p>
+                Register for industry-oriented courses and build your future
+                with prince Training Institute.
+            </p>
+
+            <a href="#register" class="hero-btn">
+
+                Register Now
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <section class="form-section" id="register">
+
+        <div class="form-card">
+
+            <div class="title">
+
+                <h2>
+
+                    <i class="fa-solid fa-user-plus"></i>
+
+                    Student Registration Form
+
+                </h2>
+
+                <p>
+                    Fill all the required details carefully.
+                </p>
+
+            </div>
+
+            <form id="registrationForm">
+
+                <div class="grid">
+
+                    <div class="input-box">
+
+                        <label>Full Name *</label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            placeholder="Enter your full name">
+
+                        <small class="error"></small>
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>Email *</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Enter email">
+
+                        <small class="error"></small>
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>Mobile Number *</label>
+
+                        <input
+                            type="text"
+                            id="mobile"
+                            maxlength="10"
+                            placeholder="10-digit mobile number">
+
+                        <small class="error"></small>
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>Date of Birth *</label>
+
+                        <input
+                            type="date"
+                            id="dob">
+
+                        <small class="error"></small>
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>Gender *</label>
+
+                        <div class="radio-group">
+
+                            <label>
+
+                                <input
+                                    type="radio"
+                                    name="gender"
+                                    value="Male">
+
+                                Male
+
+                            </label>
+
+                            <label>
+
+                                <input
+                                    type="radio"
+                                    name="gender"
+                                    value="Female">
+
+                                Female
+
+                            </label>
+
+                            <label>
+
+                                <input
+                                    type="radio"
+                                    name="gender"
+                                    value="Other">
+
+                                Other
+
+                            </label>
+
+                        </div>
+
+                        <small class="error"></small>
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>Department *</label>
+
+                        <input
+                            type="text"
+                            id="department"
+                            placeholder="CSE / IT / ECE">
+
+                        <small class="error"></small>
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>Course *</label>
+
+                        <select id="course">
+
+                            <option value="">Select Course</option>
+
+                            <option>Web Development</option>
+
+                            <option>Artificial Intelligence</option>
+
+                            <option>Data Science</option>
+
+                            <option>Python Programming</option>
+
+                            <option>Java Full Stack</option>
+
+                            <option>Cloud Computing</option>
+
+                            <option>Cyber Security</option>
+
+                        </select>
+
+                        <small class="error"></small>
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>Skills *</label>
+
+                        <div class="checkbox-group">
+
+                            <label>
+
+                                <input
+                                    type="checkbox"
+                                    name="skills"
+                                    value="HTML">
+
+                                HTML
+
+                            </label>
+
+                            <label>
+
+                                <input
+                                    type="checkbox"
+                                    name="skills"
+                                    value="CSS">
+
+                                CSS
+
+                            </label>
+
+                            <label>
+
+                                <input
+                                    type="checkbox"
+                                    name="skills"
+                                    value="JavaScript">
+
+                                JavaScript
+
+                            </label>
+
+                            <label>
+
+                                <input
+                                    type="checkbox"
+                                    name="skills"
+                                    value="Python">
+
+                                Python
+
+                            </label>
+
+                        </div>
+
+                        <small class="error"></small>
+
+                    </div>
+
+                </div>
+
+                <div class="address-box">
+
+                    <label>Address *</label>
+
+                    <textarea
+                        id="address"
+                        rows="4"
+                        placeholder="Enter address"></textarea>
+
+                    <small class="error"></small>
+
+                </div>
+
+                <div class="button-group">
+
+                    <button
+                        type="submit"
+                        class="submit-btn">
+
+                        <i class="fa-solid fa-paper-plane"></i>
+
+                        Submit
+
+                    </button>
+
+                    <button
+                        type="reset"
+                        class="reset-btn">
+
+                        <i class="fa-solid fa-rotate-left"></i>
+
+                        Reset
+
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <section class="table-section" id="students">
+
+        <div class="table-card">
+
+            <div class="table-title">
+
+                <h2>
+
+                    <i class="fa-solid fa-users"></i>
+
+                    Registered Students
+
+                </h2>
+
+            </div>
+
+            <div class="table-responsive">
+
+                <table id="studentTable">
+
+                    <thead>
+                           <tr>
+
+                            <th>Reg ID</th>
+
+                            <th>Name</th>
+
+                            <th>Email</th>
+
+                            <th>Mobile</th>
+
+                            <th>Gender</th>
+
+                            <th>Department</th>
+
+                            <th>Course</th>
+
+                            <th>Skills</th>
+
+                            <th>DOB</th>
+
+                            <th>Address</th>
+                              
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <footer id="contact">
+
+        <div class="footer-content">
+
+            <h3>prince Training Institute</h3>
+
+            <p>
+
+                Empowering Students Through Quality Education & Technology
+
+            </p>
+
+            <div class="social">
+
+                <a href="#"><i class="fab fa-facebook"></i></a>
+
+                <a href="#"><i class="fab fa-instagram"></i></a>
+
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+
+                <a href="#"><i class="fab fa-github"></i></a>
+
+            </div>
+
+            <p class="copy">
+
+                © 2026 prince Training Institute | All Rights Reserved
+
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
